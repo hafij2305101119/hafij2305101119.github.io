@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | CSE Student &amp; Web Developer</title>
+  <meta name="description" content="Personal website of Your Name, a CSE student and web developer. Projects, skills, CV and contact.">
+  <meta property="og:title" content="Your Name | CSE Student &amp; Web Developer">
+  <meta property="og:description" content="Projects, skills, CV and contact.">
+  <meta property="og:image" content="assets/photo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#home" class="logo">Your<span>Name</span></a>
+    <nav id="menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" class="icon-btn" aria-label="Switch dark or light mode">&#9790;</button>
+    <button id="burger" class="icon-btn burger" aria-label="Open menu">&#9776;</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hello">Hi, I'm</p>
+        <h1>Your Name</h1>
+        <p class="role">I am a <span id="typed">CSE Student</span><span class="cursor">|</span></p>
+        <p class="lead">I build small, useful things for the web and explain code in simple words.</p>
+        <div class="buttons">
+          <a href="assets/cv.pdf" class="btn primary" download>Download CV</a>
+          <a href="#contact" class="btn">Contact me</a>
+        </div>
+      </div>
+      <img src="assets/photo.jpg" alt="Photo of Your Name" class="avatar">
+    </section>
+
+    <section id="about" class="reveal">
+      <h2>About me</h2>
+      <p>I'm a computer science student who enjoys building small web projects and explaining code in simple words.
+         Right now I'm studying for my B.Sc. in Computer Science &amp; Engineering and learning something new every week.</p>
+    </section>
+
+    <section id="skills" class="reveal">
+      <h2>Skills</h2>
+      <div class="skill-groups">
+        <div class="card"><h3>Languages</h3><ul class="tags"><li>C</li><li>Python</li><li>JavaScript</li></ul></div>
+        <div class="card"><h3>Web</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>Responsive design</li></ul></div>
+        <div class="card"><h3>Tools</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Linux terminal</li></ul></div>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="card">
+          <h3>To-do List App</h3>
+          <p>A to-do app with HTML, CSS and JavaScript that saves tasks in the browser.</p>
+          <a href="https://github.com/yourname" class="link">View on GitHub &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Weather Widget</h3>
+          <p>Shows the weather for any city using a free public API.</p>
+          <a href="https://github.com/yourname" class="link">View on GitHub &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>C Programming Notes</h3>
+          <p>Short notes and solved problems for beginners.</p>
+          <a href="https://github.com/yourname" class="link">View on GitHub &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="journey" class="reveal">
+      <h2>Journey</h2>
+      <ol class="timeline">
+        <li><span class="when">20XX - Present</span><h3>B.Sc. in Computer Science &amp; Engineering</h3><p>Your University</p></li>
+        <li><span class="when">20XX - 20XX</span><h3>Your Role (e.g. Teaching Assistant)</h3><p>Organisation Name</p></li>
+        <li><span class="when">20XX</span><h3>Your Role (e.g. Volunteer / Club Member)</h3><p>Organisation Name</p></li>
+        <li><span class="when">20XX</span><h3>Higher Secondary Certificate (Science)</h3><p>Your College</p></li>
+      </ol>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h2>Let's talk</h2>
+      <p>Have a question or an idea? Send me a message.</p>
+      <div class="contact-links">
+        <a href="mailto:you@example.com" class="btn primary">you@example.com</a>
+        <a href="https://github.com/yourname" class="btn">GitHub</a>
+        <a href="https://linkedin.com/in/yourname" class="btn">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year">2026</span> Your Name. Made with HTML, CSS &amp; JavaScript.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
